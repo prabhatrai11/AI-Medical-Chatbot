@@ -1,0 +1,11 @@
+gradio>=5.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Optional: uncomment if using LLM_PROVIDER=huggingface locally
+# transformers>=4.46.0
+# torch>=2.3.0
+# accelerate>=0.34.0
+
+# Testing
+pytest>=8.0.0
